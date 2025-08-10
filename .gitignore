@@ -1,0 +1,21 @@
+# Build output
+*.o
+*.bin
+*.iso
+
+# Object files directory
+obj/
+
+# VSCode settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+
+# Exceptions — always track these
+!linker.ld
+!Makefile
